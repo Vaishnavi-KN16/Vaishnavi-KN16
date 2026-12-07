@@ -1,5 +1,5 @@
 
-#  Evidence - ( MY IDEAS CAN BE BUILT ) .
+#  Evidence that  MY IDEAS CAN BE BUILT  
 
 `AI & DS` `Software Engineering` `Open Source` `DevOps & Cloud` `MERN` `App Development`
 
